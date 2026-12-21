@@ -10,7 +10,9 @@
   },
   "dependencies": {
     "@solidjs/web": "^2.0.6",
-    "solid-js": "^2.0.6"
+    "lucide": "1.94.0",
+    "solid-js": "^2.0.6",
+    "three": "0.187.0"
   },
   "devDependencies": {
     "@solidjs/vite-plugin": "^3.0.1",
