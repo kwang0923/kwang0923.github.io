@@ -21,7 +21,7 @@ function App() {
             <div class="container hero-grid">
               <div>
                 <span class="eyebrow"><span class="status-dot" aria-hidden="true"></span> JUNIOR ENGINEER · LEARNING IN PUBLIC</span>
-                <h1 id="hero-title">서비스의 뒤편을<br><span class="accent">단단하게 만드는</span><br>엔지니어.</h1>
+                <h1 id="hero-title">서비스의 뒤편을<br /><span class="accent">단단하게 만드는</span><br />엔지니어.</h1>
                 <p class="hero-copy">안녕하세요, 김광수입니다. 개발 경험을 바탕으로 <strong>AWS 클라우드 · DevOps · 인프라 엔지니어</strong>를 목표로 성장하고 있습니다. 작은 자동화부터 안정적인 운영까지, 왜 이렇게 동작하는지 이해하고 개선하는 일을 좋아합니다.</p>
                 <div class="actions">
                   <a class="action action-primary" href="#focus">관심 분야 살펴보기 <span aria-hidden="true"> ↗</span></a>
@@ -30,9 +30,9 @@ function App() {
               </div>
               <div class="terminal" role="img" aria-label="클라우드 엔지니어를 지향하는 김광수의 관심 분야를 표현한 터미널 스타일 카드">
                 <div class="terminal-top" aria-hidden="true"><i></i><i></i><i></i><span class="terminal-label">about-me.sh</span></div>
-                <p><span class="prompt">$</span> whoami<br><span class="value">kwangsoo / junior engineer</span></p>
-                <p><span class="prompt">$</span> cat interests.txt<br><span class="comment">AWS · Cloud Architecture</span><br><span class="comment">Automation · CI/CD</span><br><span class="comment">Linux · Observability</span></p>
-                <p><span class="prompt">$</span> echo $MINDSET<br><span class="value">Learn. Build. Improve.</span></p>
+                <p><span class="prompt">$</span> whoami<br /><span class="value">kwangsoo / junior engineer</span></p>
+                <p><span class="prompt">$</span> cat interests.txt<br /><span class="comment">AWS · Cloud Architecture</span><br /><span class="comment">Automation · CI/CD</span><br /><span class="comment">Linux · Observability</span></p>
+                <p><span class="prompt">$</span> echo $MINDSET<br /><span class="value">Learn. Build. Improve.</span></p>
               </div>
             </div>
           </section>
